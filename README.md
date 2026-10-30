@@ -34,6 +34,10 @@ inserted:
 165C26 165C26
 
 
+Editor → Color Scheme → General → Code → Identifier under caret
+普通引用：514638
+写入引用：4C405B（首选）
+
 
 ### Tips
 

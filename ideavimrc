@@ -142,7 +142,7 @@ map <leader>\| <Action>(SplitVertically)
 imap <C-]> <c-o>f<right>
 
 " find and replace
-map <leader>ff <Action>(GotoFile)
+map <leader>ff <Action>(GotoClass)
 map <leader><leader> <Action>(GotoClass)
 map <leader>fa <Action>(FindInPath)
 map <leader>/ <Action>(FindInPath)
@@ -167,6 +167,7 @@ map <A-z><A-z> <Action>(HideAllWindows)
 
 map gd <Action>(GotoDeclaration)zz
 map gi <Action>(GotoImplementation)zz
+nmap ge <Action>(GotoImplementation)zz
 map gy <Action>(GotoTypeDeclaration)zz
 map gr <Action>(ShowUsages)zz
 map gt <Action>(GotoSuperMethod)zz
@@ -291,9 +292,11 @@ nmap <leader>ga <Action>(CheckinProject)
 nmap <leader>gp <Action>(Vcs.Push)
 nmap <leader>gr <Action>(Vcs.RollbackChangedLines)
 nmap <leader>db <Action>(ShowBlankDiffWindow)
-nmap <leader>gq <Action>(EditSource)
+nmap <leader>gq <Action>(Diff.OpenInEditor)
+nmap <leader>gc <Action>(CopyReference)
 
 nmap <leader>gp <Action>(CopyReferencePopupGroup)
+nmap <leader>gP <Action>(Tool_External Tools_icode push)
 
 nmap g; <Action>(JumpToLastChange)
 nmap g, <Action>(JumpToNextChange)

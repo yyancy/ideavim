@@ -285,7 +285,8 @@ nmap [[ <Action>(EditorCodeBlockStart)
 nmap ]] <Action>(EditorCodeBlockEnd)
 map gh <Action>(QuickJavaDoc)
 
-nmap <leader>gD <Action>(Compare.SameVersion)
+" nmap <leader>gD <Action>(Compare.SameVersion)
+nmap <leader>gD <Action>(devkit.springnav.GoToSpringBean)
 
 nmap <leader>gl <Action>(Vcs.UpdateProject)
 nmap <leader>ga <Action>(CheckinProject)
